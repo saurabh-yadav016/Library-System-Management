@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pay Fine</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Library Admin</h2>
+      <button onclick="goTo('available-books.html')">Available Books</button>
+      <button onclick="goTo('issue-book.html')">Book Issue</button>
+      <button onclick="goTo('return-book.html')">Return Book</button>
+      <button onclick="goTo('pay-fine.html')">Pay Fine</button>
+    </aside>
+
+    <div class="main">
+      <div class="navbar">
+        <input type="text" placeholder="Search..." />
+        <h3>Pay Fine</h3>
+      </div>
+
+      <div class="content">
+        <div class="card" style="margin:auto; max-width:420px;">
+          <form id="fine-form">
+            <label>Book Name</label>
+            <input type="text" id="fine-book-name" readonly />
+
+            <label>Fine Amount (₹)</label>
+            <input type="number" id="fine-amount" readonly />
+
+            <div class="checkbox-row">
+              <input type="checkbox" id="fine-paid" />
+              <label for="fine-paid">Fine Paid</label>
+            </div>
+
+            <label>Remarks (optional)</label>
+            <textarea id="fine-remarks" rows="3"></textarea>
+
+            <div id="fine-error" class="error"></div>
+            <div id="fine-success" class="success"></div>
+
+            <button type="submit" class="btn-primary" style="width:100%;">
+              Confirm
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

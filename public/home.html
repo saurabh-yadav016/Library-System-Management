@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Library Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Library Admin</h2>
+      <button onclick="goTo('available-books.html')">Available Books</button>
+      <button onclick="goTo('issue-book.html')">Book Issue</button>
+      <button onclick="goTo('return-book.html')">Return Book</button>
+      <button onclick="goTo('pay-fine.html')">Pay Fine</button>
+    </aside>
+
+    <div class="main">
+      <div class="navbar">
+        <input type="text" placeholder="Search..." />
+        <h3>Welcome Admin</h3>
+      </div>
+      <div class="content">
+        <h2>Dashboard</h2>
+        <p style="margin-top:10px;">
+          Use the left menu to manage books, issues, returns and fines.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

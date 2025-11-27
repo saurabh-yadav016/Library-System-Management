@@ -1,0 +1,308 @@
+/* ===== LIBRARY THEME GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+body {
+  background: #fff8e7; /* soft book page background */
+  color: #4b3832; /* vintage book brown text */
+}
+
+/* ===== CENTER PAGE (LOGIN) ===== */
+.center-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(135deg, rgba(255,248,231,0.7), rgba(255,239,210,0.7));
+}
+
+/* ===== CARD (BOOK-LIKE BOX) ===== */
+.card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 14px;
+  border: 2px solid #d7ccc8;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+  background-image:
+    radial-gradient(circle at top left, #faf3e0 10%, transparent 40%);
+  width: 100%;
+  max-width: 460px;   /* wider than before */
+}
+
+/* Full-screen form wrapper for inner pages (issue, return, fine) */
+.form-page {
+  min-height: calc(100vh - 70px); /* below navbar */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Wider card version if you want bigger forms */
+.card.wide {
+  max-width: 720px;
+}
+
+/* ===== INPUT STYLING ===== */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 14px;
+  border-radius: 6px;
+  border: 1.5px solid #a1887f;
+  background: #faf3e0;
+  color: #3e2723;
+  font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #6d4c41;
+  box-shadow: 0 0 8px rgba(109,76,65,0.6);
+}
+
+/* ===== BUTTONS ===== */
+button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  font-size: 15px;
+}
+
+.btn-primary {
+  background: #6d4c41; /* wood brown */
+  color: #fff8e1;
+}
+
+.btn-primary:hover {
+  background: #4e342e;
+  transform: scale(1.02);
+}
+
+/* ===== ERROR & SUCCESS MESSAGE ===== */
+.error {
+  background: #ffebee;
+  border-left: 4px solid #d32f2f;
+  color: #b71c1c;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.success {
+  background: #e8f5e9;
+  border-left: 4px solid #2e7d32;
+  color: #1b5e20;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* ===== DASHBOARD LAYOUT ===== */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR (BOOK RACK STYLE) ===== */
+.sidebar {
+  width: 240px;
+  background: #3e2723;
+  padding: 18px;
+  border-right: 6px solid #6d4c41;
+  box-shadow: inset -10px 0 15px rgba(0,0,0,0.4);
+}
+
+.sidebar h2 {
+  font-size: 19px;
+  margin-bottom: 18px;
+  color: #ffd180;
+  text-align: center;
+  border-bottom: 2px dashed #a1887f;
+  padding-bottom: 8px;
+  letter-spacing: 0.6px;
+}
+
+.sidebar button {
+  width: 100%;
+  background: #5d4037;
+  color: #ffecb3;
+  text-align: left;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-left: 4px solid #ffd180;
+}
+
+.sidebar button:hover {
+  background: #4e342e;
+  padding-left: 18px;
+}
+
+/* ===== MAIN AREA ===== */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: #4e342e;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 4px solid #a1887f;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  gap: 10px;
+}
+
+.navbar input {
+  width: 260px;
+  border: 1.5px solid #d7ccc8;
+  background: #fff3e0;
+  color: #3e2723;
+  padding: 8px 12px;
+}
+
+.navbar h3 {
+  font-size: 18px;
+  color: #fff8e1;
+  font-weight: bold;
+  letter-spacing: 0.7px;
+}
+
+/* ===== CONTENT AREA ===== */
+.content {
+  padding: 18px;
+}
+
+/* ===== TABLE (LIBRARY RECORD STYLE) ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1.8px solid #a1887f;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1.2px solid #d7ccc8;
+}
+
+th {
+  background: #6d4c41;
+  color: #fff8e1;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+tr:hover {
+  background: #fff3e0;
+}
+
+/* Checkbox row */
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  margin: 12px 0;
+  color: #3e2723;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+
+/* Medium screens: tablet */
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    box-shadow: none;
+    border-right: none;
+    border-bottom: 4px solid #6d4c41;
+  }
+
+  .sidebar h2 {
+    width: 100%;
+  }
+
+  .sidebar button {
+    width: 48%;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar input {
+    width: 100%;
+  }
+
+  .content {
+    padding: 14px;
+  }
+
+  .form-page {
+    min-height: auto;
+    padding: 16px 0;
+  }
+}
+
+/* Small screens: mobile */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+  .sidebar {
+    padding: 10px;
+  }
+
+  .sidebar button {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .navbar {
+    padding: 10px 12px;
+  }
+
+  .navbar h3 {
+    font-size: 16px;
+  }
+
+  .card {
+    padding: 18px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.15);
+    max-width: 100%;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+}

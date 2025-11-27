@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Return Book</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Library Admin</h2>
+      <button onclick="goTo('available-books.html')">Available Books</button>
+      <button onclick="goTo('issue-book.html')">Book Issue</button>
+      <button onclick="goTo('return-book.html')">Return Book</button>
+      <button onclick="goTo('pay-fine.html')">Pay Fine</button>
+    </aside>
+
+    <div class="main">
+      <div class="navbar">
+        <input type="text" placeholder="Search..." />
+        <h3>Return Book</h3>
+      </div>
+
+      <div class="content">
+        <div class="card" style="margin:auto; max-width:420px;">
+          <form id="return-form">
+            <label>Serial Number (mandatory)</label>
+            <input type="text" id="serial-no" placeholder="Enter serial no." />
+
+            <label>Book Name</label>
+            <input type="text" id="return-book-name" readonly />
+
+            <label>Author Name</label>
+            <input type="text" id="return-author" readonly />
+
+            <label>Issue Date</label>
+            <input type="date" id="return-issue-date" readonly />
+
+            <label>Return Date (auto but editable earlier/later)</label>
+            <input type="date" id="return-return-date" />
+
+            <div id="return-error" class="error"></div>
+
+            <button type="submit" class="btn-primary" style="width:100%;">
+              Confirm Return
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
